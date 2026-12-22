@@ -7,8 +7,8 @@ import pytest
 from scripts.check_framework import check_framework
 
 EXPECTED = {
-    "homeassistant": "2026.11.0",
-    "pytest-homeassistant": "2026.11.0",
+    "homeassistant": "2026.12.3",
+    "pytest-homeassistant": "2026.12.3",
     "aiohttp": "3.14.5",
     "probatio": "0.13.0",
 }
