@@ -63,3 +63,10 @@ releases, including on tag pushes.
 5. Verify HACS custom-repository installation separately. Default-catalog inclusion
    is a later [HACS submission](https://www.hacs.xyz/docs/publish/include/), not an
    automatic consequence of publishing a release.
+
+## Package installation for compatibility tests
+
+Use an external uv 0.13.4 or newer for the initial locked sync. The minimum
+Core test environment installs uv 0.12.23 as a transitive dependency. Keep
+it offline because its bundled CA list is affected by GHSA-hq85-5cpj-mr62.
+After syncing, prefix local test commands with `UV_OFFLINE=true` to match CI.
