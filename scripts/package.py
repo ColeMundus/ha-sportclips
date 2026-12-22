@@ -54,7 +54,7 @@ def build(root: Path, output: Path) -> Path:
         raise ValueError("English translation differs")
     from PIL import Image
 
-    with Image.open(component / "brand/icon.png") as icon:
+    with Image.open(component / "brand/icon.png", formats=("PNG",)) as icon:
         if icon.format != "PNG" or icon.size != (256, 256):
             raise ValueError("invalid icon")
         icon.verify()
