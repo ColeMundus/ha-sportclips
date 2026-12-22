@@ -12,12 +12,10 @@ dev = [
  "pytest-randomly>=5.1.0,<6",
 ]
 minimum = [
- "homeassistant==2026.10.0",
  "pytest-homeassistant-custom-component==0.13.371",
 ]
 latest = [
- "homeassistant==2026.11.0",
- "pytest-homeassistant==2026.11.0",
+ "pytest-homeassistant==2026.12.3",
 ]
 
 [tool.uv]

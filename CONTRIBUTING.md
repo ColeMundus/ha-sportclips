@@ -2,7 +2,7 @@
 
 Use uv and Python 3.14.7. The lock pins separate compatibility lanes:
 Core 2026.10.0 / pytest-homeassistant-custom-component 0.13.371 (minimum),
-and Core 2026.11.0 / official pytest-homeassistant 2026.11.0 (latest tested).
+and Core 2026.12.3 / official pytest-homeassistant 2026.12.3 (latest tested).
 The default environment selects minimum. Never install both harnesses together.
 
 ```sh

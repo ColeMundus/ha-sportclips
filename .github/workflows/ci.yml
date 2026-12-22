@@ -90,9 +90,9 @@ jobs:
             harness-version: '0.13.371'
             aiohttp: '3.14.4'
           - lane: latest
-            core: '2026.11.0'
+            core: '2026.12.3'
             harness: pytest-homeassistant
-            harness-version: '2026.11.0'
+            harness-version: '2026.12.3'
             aiohttp: '3.14.5'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
