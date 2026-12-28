@@ -40,8 +40,8 @@ versions, reproduction steps and sanitized errors when reporting a bug.
 
 The package command builds a deterministic manual-install ZIP and SHA256 file in
 `dist/`. Extract it at the HA configuration root; it includes
-`custom_components/sportclips/`. HACS instead downloads repository source using
-the standard integration layout, without `zip_release`.
+`custom_components/sportclips/`. HACS extracts the separate `hacs.zip`
+directly into the component directory.
 
 ## Release preparation
 
@@ -59,7 +59,9 @@ releases, including on tag pushes.
    ignored checks.
 4. Create an immutable version tag at that tested commit and a matching GitHub
    release, marking beta releases as prereleases. Verify the remote tag's commit
-   and release version. A tag alone is not a HACS release; no attached ZIP is needed.
+   and release version. Build `dist/hacs.zip` with
+   `python3 scripts/build_hacs.py` and attach it to the release. The release
+   workflow adds it if missing.
 5. Verify HACS custom-repository installation separately. Default-catalog inclusion
    is a later [HACS submission](https://www.hacs.xyz/docs/publish/include/), not an
    automatic consequence of publishing a release.

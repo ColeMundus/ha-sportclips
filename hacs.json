@@ -1,5 +1,10 @@
 {
   "name": "Sport Clips",
-  "country": ["US", "CA"],
-  "homeassistant": "2026.10.0"
+  "country": [
+    "US",
+    "CA"
+  ],
+  "homeassistant": "2026.10.0",
+  "zip_release": true,
+  "filename": "hacs.zip"
 }
